@@ -136,6 +136,7 @@
 
 ## 7. 저장소 구조 (Repository Structure)
 
+```text
 1-Day-1-AI/
 ├── README.md
 ├── 2026/
@@ -146,6 +147,7 @@
     └── 01/
         ├── 01.md
         └── 02.md
+```
 
 - 연도 및 월별로 학습 기록을 분류한다.
 - 하루에 하나의 Markdown 파일을 작성한다.
@@ -158,18 +160,6 @@
 | docs | 새로운 학습 기록 작성 및 내용 추가 |
 | fix | 잘못된 학습 내용 수정 |
 | chore | 저장소 및 폴더 구조 관리 |
-
-### Commit Message
-
-docs: Day 001 - KV Cache
-
-docs: Day 002 - FlashAttention
-
-docs: Day 003 - Speculative Decoding
-
-fix: correct KV Cache explanation
-
-chore: update repository structure
 
 ## 9. 학습 원칙 (Principles)
 
