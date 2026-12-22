@@ -162,9 +162,13 @@
 ### Commit Message
 
 docs: Day 001 - KV Cache
+
 docs: Day 002 - FlashAttention
+
 docs: Day 003 - Speculative Decoding
+
 fix: correct KV Cache explanation
+
 chore: update repository structure
 
 ## 9. 학습 원칙 (Principles)
