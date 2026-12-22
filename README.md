@@ -1,2 +1,9 @@
-# 1_Day_1_AI
-Daily AI learning, trends, and insights.
+# 1 Day 1 AI
+
+하루 한 시간, AI의 변화와 기술을 기록합니다.
+
+## Goal
+
+- 최신 AI 기술 및 트렌드 파악
+- 새로운 AI 개념과 기술 학습
+- 꾸준한 학습 및 기록 습관 형성
